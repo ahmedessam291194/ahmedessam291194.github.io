@@ -1,79 +1,415 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmed Essam | Freelance Software Development</title>
-<meta name="description" content="Ahmed Essam - freelance software development services: web applications, mobile apps, APIs and cloud deployment. Based in Shubra El Kheima, Qalyubia, Egypt.">
-<style>
-  body { margin: 0; font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #f7f8fa; color: #1f2937; line-height: 1.6; }
-  .wrap { max-width: 800px; margin: 0 auto; padding: 56px 24px; }
-  h1 { font-size: 2.2rem; margin: 0 0 4px; }
-  .role { font-size: 1.15rem; color: #2563eb; margin: 0 0 4px; }
-  .loc { color: #6b7280; margin: 0 0 32px; }
-  h2 { font-size: 1.25rem; margin: 40px 0 14px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
-  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 18px; }
-  .card h3 { margin: 0 0 6px; font-size: 1.02rem; }
-  .card p { margin: 0; color: #4b5563; font-size: 0.95rem; }
-  ul.skills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  ul.skills li { background: #e8efff; color: #1e40af; padding: 4px 12px; border-radius: 999px; font-size: 0.92rem; }
-  ol.steps li { margin-bottom: 6px; }
-  a { color: #2563eb; }
-  .contact p { margin: 4px 0; }
-  footer { margin-top: 48px; color: #9ca3af; font-size: 0.85rem; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Abdellatif | Software Development &amp; Digital Products</title>
+  <meta name="description" content="Ahmed Abdellatif — Independent software development business building web applications, mobile apps, backend APIs, and cloud platforms including Taslemat and Car Scanner.">
+  <link rel="canonical" href="https://ahmedabdellatif.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ahmedabdellatif.dev/">
+  <meta property="og:title" content="Ahmed Abdellatif | Software Development &amp; Digital Products">
+  <meta property="og:description" content="Independent software development services and digital products — Web, Mobile, APIs &amp; Cloud.">
+  <meta property="og:site_name" content="Ahmed Abdellatif">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3EAA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<div class="wrap">
-  <h1>Ahmed Essam</h1>
-  <p class="role">Freelance Software Developer - Web, Mobile &amp; Cloud</p>
-  <p class="loc">Shubra El Kheima, Qalyubia, Egypt</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Ahmed Abdellatif Home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-name">Ahmed Abdellatif</span>
+      </a>
 
-  <h2>About</h2>
-  <p>I'm an independent software developer offering freelance development services to individuals and businesses. I design, build and deploy web applications, mobile apps and backend systems, with several years of experience in .NET, Angular, Flutter and cloud platforms, and in leading development teams.</p>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
 
-  <h2>Services</h2>
-  <div class="services">
-    <div class="card"><h3>Web Application Development</h3><p>Custom web apps and admin dashboards built with ASP.NET Core and Angular.</p></div>
-    <div class="card"><h3>Mobile App Development</h3><p>Cross-platform Android and iOS apps built with Flutter.</p></div>
-    <div class="card"><h3>APIs &amp; Backend Systems</h3><p>REST APIs, integrations and databases (SQL Server, Oracle).</p></div>
-    <div class="card"><h3>Cloud Deployment</h3><p>Deploying and maintaining applications on Microsoft Azure and AWS.</p></div>
-  </div>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#skills">Expertise</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>How We Work</h2>
-  <ol class="steps">
-    <li>Send me an email describing your project and requirements.</li>
-    <li>I reply with a proposal, timeline and cost estimate.</li>
-    <li>Development with regular progress updates and demos.</li>
-    <li>Delivery, deployment and support after launch.</li>
-  </ol>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Independent Software Development
+          </div>
+          <h1>Building reliable web, mobile, and cloud software for modern businesses.</h1>
+          <p class="hero-subtitle">
+            <strong>Ahmed Abdellatif</strong> is an independent software engineering practice based in Egypt, designing, developing, and operating production web platforms, cross-platform mobile applications, and scalable backend systems.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">
+              Explore Products
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Business Inquiries</a>
+          </div>
+        </div>
 
-  <h2>Skills</h2>
-  <ul class="skills">
-    <li>.NET Core / C#</li>
-    <li>ASP.NET Web API</li>
-    <li>Angular</li>
-    <li>Flutter</li>
-    <li>Oracle PL/SQL</li>
-    <li>SQL Server</li>
-    <li>Azure</li>
-    <li>AWS</li>
-  </ul>
+        <div class="trust-bar" aria-label="Business highlights">
+          <div class="trust-item">
+            <span class="trust-label">Business Portfolio</span>
+            <span class="trust-value">Ahmed Abdellatif (ahmedabdellatif.dev)</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-label">Core Focus</span>
+            <span class="trust-value">Web Apps &middot; Mobile Apps &middot; Cloud APIs</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-label">Location</span>
+            <span class="trust-value">Shubra El Kheima, Qalyubia, Egypt</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h2>Projects</h2>
-  <ul>
-    <li><a href="car-scanner/">Car Scanner</a> - OBD2 vehicle diagnostics mobile app</li>
-  </ul>
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Featured Products</p>
+          <h2 class="section-title">Software products built and operated in production</h2>
+          <p class="section-desc">End-to-end digital platforms and mobile applications engineered for reliability, performance, and user privacy.</p>
+        </div>
 
-  <h2>Contact</h2>
-  <div class="contact">
-    <p>Email: <a href="mailto:ahmedessam291194@gmail.com">ahmedessam291194@gmail.com</a></p>
-    <p>GitHub: <a href="https://github.com/ahmedessam291194">github.com/ahmedessam291194</a></p>
-    <p>Location: Shubra El Kheima, Qalyubia, Egypt</p>
-  </div>
+        <div class="products-grid">
+          <article class="product-card product-card--taslemat">
+            <div>
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                    <circle cx="12" cy="13" r="4"></circle>
+                  </svg>
+                </div>
+                <span class="status-badge">Live SaaS Platform</span>
+              </div>
 
-  <footer>&copy; 2026 Ahmed Essam &middot; <a href="privacy.html">Privacy Policy</a></footer>
-</div>
+              <h3>Taslemat</h3>
+              <p class="product-domain">taslemat.com</p>
+              <p class="product-summary">
+                A cloud photo and video delivery platform built for photographers and video editors to deliver high-resolution media to clients through branded links, client selection workflows, and public portfolios.
+              </p>
+
+              <ul class="product-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Direct cloud uploads, automated watermarking, and mobile-optimized video previews</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Client galleries with photo selection, favorites, comments, and full-resolution downloads</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Public portfolios, photographer directory, booking calendar, team access, and subscriptions</span>
+                </li>
+              </ul>
+
+              <ul class="tag-list">
+                <li class="tag">ASP.NET Core</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Cloud Storage (S3)</li>
+                <li class="tag">Hangfire</li>
+              </ul>
+            </div>
+
+            <a class="product-link" href="https://taslemat.com" target="_blank" rel="noopener noreferrer">
+              Visit taslemat.com
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="product-card product-card--scanner">
+            <div>
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+                    <circle cx="7" cy="17" r="2"></circle>
+                    <path d="M9 17h6"></path>
+                    <circle cx="17" cy="17" r="2"></circle>
+                  </svg>
+                </div>
+                <span class="status-badge status-badge--blue">Android Mobile App</span>
+              </div>
+
+              <h3>Car Scanner</h3>
+              <p class="product-domain">OBD2 ELM327 Vehicle Diagnostics</p>
+              <p class="product-summary">
+                A privacy-first OBD-II vehicle diagnostics mobile application that connects to ELM327 adapters to monitor live engine sensors, read diagnostic trouble codes, and log trips directly on-device.
+              </p>
+
+              <ul class="product-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Real-time OBD-II sensor dashboards and diagnostic trouble code (DTC) history</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Trip logging with GPS speed &amp; altitude and exportable PDF, CSV, and JSON reports</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>No account required — vehicle profiles, VINs, and trip logs remain private on the device</span>
+                </li>
+              </ul>
+
+              <ul class="tag-list">
+                <li class="tag">Android</li>
+                <li class="tag">Flutter</li>
+                <li class="tag">OBD-II / ELM327</li>
+                <li class="tag">Privacy-First</li>
+              </ul>
+            </div>
+
+            <a class="product-link" href="https://play.google.com/store/apps/details?id=com.aemdev.carscanner" target="_blank" rel="noopener noreferrer">
+              View on Google Play
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Services</p>
+          <h2 class="section-title">Full-cycle software development services</h2>
+          <p class="section-desc">Partnering with startups, businesses, and individuals from architecture and development through cloud deployment and ongoing support.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Web Application Development</h3>
+            <p>Custom SaaS platforms, customer portals, and administrative dashboards engineered with ASP.NET Core and Angular.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Mobile App Development</h3>
+            <p>High-performance cross-platform Android and iOS applications built with Flutter, tailored for reliability and smooth user experiences.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>APIs &amp; Backend Systems</h3>
+            <p>Secure REST APIs, third-party integrations, background job processing, and relational database design on PostgreSQL, SQL Server, and Oracle.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3>Cloud Deployment &amp; Operations</h3>
+            <p>Containerized deployments, CI/CD pipelines, monitoring, and long-term maintenance across Microsoft Azure, AWS, and Docker environments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">How We Work</p>
+          <h2 class="section-title">A clear, transparent delivery process</h2>
+          <p class="section-desc">Structured communication and predictable milestones from initial discovery through post-launch support.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <h3>Discovery &amp; Scope</h3>
+            <p>Share your project goals, target users, and technical requirements by email.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <h3>Proposal &amp; Plan</h3>
+            <p>Receive a clear technical proposal with architecture, milestones, timeline, and cost estimate.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <h3>Iterative Delivery</h3>
+            <p>Focused engineering sprints with regular progress updates, staging demos, and review cycles.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">04</span>
+            <h3>Launch &amp; Support</h3>
+            <p>Production deployment, handover documentation, and ongoing maintenance after launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Technical Expertise</p>
+          <h2 class="section-title">Core technologies &amp; platforms</h2>
+          <p class="section-desc">Proven stack backed by years of hands-on production engineering and technical team leadership.</p>
+        </div>
+
+        <div class="skills-groups">
+          <div class="skill-group">
+            <h3>Backend &amp; Architecture</h3>
+            <ul class="skill-pills">
+              <li>.NET Core / C#</li>
+              <li>ASP.NET Core Web API</li>
+              <li>Entity Framework Core</li>
+              <li>Hangfire</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Web &amp; Mobile</h3>
+            <ul class="skill-pills">
+              <li>Angular</li>
+              <li>Flutter</li>
+              <li>Android</li>
+              <li>TypeScript</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Data &amp; Cloud</h3>
+            <ul class="skill-pills">
+              <li>PostgreSQL</li>
+              <li>SQL Server</li>
+              <li>Oracle PL/SQL</li>
+              <li>Microsoft Azure</li>
+              <li>AWS &amp; Docker</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-lead">
+            <p class="section-kicker">Contact</p>
+            <h2>Start a project or business inquiry</h2>
+            <p>
+              Whether you need a custom web platform, a mobile application, or technical consulting for an existing system, reach out directly by email and I will respond with next steps.
+            </p>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="mailto:ahmedessam291194@gmail.com">
+                Email Ahmed Abdellatif
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/ahmedessam291194" target="_blank" rel="noopener noreferrer">
+                GitHub Profile
+              </a>
+            </div>
+          </div>
+
+          <aside class="business-details" aria-label="Business information">
+            <h3>Business Information</h3>
+            <dl class="detail-list">
+              <div class="detail-row">
+                <dt>Business / Portfolio Name</dt>
+                <dd>Ahmed Abdellatif</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Official Website</dt>
+                <dd><a href="https://ahmedabdellatif.dev">ahmedabdellatif.dev</a></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Contact Email</dt>
+                <dd><a href="mailto:ahmedessam291194@gmail.com">ahmedessam291194@gmail.com</a></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Location</dt>
+                <dd>Shubra El Kheima, Qalyubia, Egypt</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Products</dt>
+                <dd><a href="https://taslemat.com" target="_blank" rel="noopener noreferrer">Taslemat</a> &middot; <a href="https://play.google.com/store/apps/details?id=com.aemdev.carscanner" target="_blank" rel="noopener noreferrer">Car Scanner</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Ahmed Abdellatif. All rights reserved.</div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://taslemat.com" target="_blank" rel="noopener noreferrer">Taslemat</a>
+        <a href="https://play.google.com/store/apps/details?id=com.aemdev.carscanner" target="_blank" rel="noopener noreferrer">Car Scanner</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector('.menu-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
